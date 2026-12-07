@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "sport-fitness",
+  "label": "Sport & Fitness Store",
+  "name": "Sport i fitness",
+  "headline": "Ruch w swoim tempie.",
+  "description": "Sprzęt siłowy, akcesoria do ćwiczeń i odzież treningowa.",
+  "ink": "#30391d",
+  "tint": "#e9edb1",
+  "categories": [
+    "Sprzęt siłowy",
+    "Maty treningowe",
+    "Akcesoria fitness",
+    "Odzież sportowa"
+  ],
+  "products": [
+    {
+      "key": "weight",
+      "name": "Kettlebell Forma 8",
+      "price": "139",
+      "description": "Żeliwny odważnik z szerokim uchwytem.",
+      "category": 0,
+      "attributes": {
+        "Masa": "8 kg",
+        "Materiał": "Żeliwo"
+      },
+      "weight_kg": "8"
+    },
+    {
+      "key": "mat",
+      "name": "Mata Flow",
+      "price": "99",
+      "description": "Rolowana mata z teksturowaną powierzchnią.",
+      "category": 1,
+      "attributes": {
+        "Grubość": "6 mm",
+        "Długość": "180 cm"
+      },
+      "weight_kg": "0.95"
+    },
+    {
+      "key": "band",
+      "name": "Guma Loop",
+      "price": "39",
+      "description": "Elastyczna pętla do treningu oporowego.",
+      "category": 2,
+      "attributes": {
+        "Opór": "Średni",
+        "Obwód": "60 cm"
+      },
+      "weight_kg": "0.1"
+    },
+    {
+      "key": "shirt",
+      "name": "Koszulka Tempo",
+      "price": "89",
+      "description": "Koszulka treningowa z krótkim rękawem, rozmiar M.",
+      "category": 3,
+      "attributes": {
+        "Rozmiar": "M",
+        "Krój": "Regular"
+      },
+      "weight_kg": "0.18"
+    }
+  ]
+}
