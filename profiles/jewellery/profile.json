@@ -1,0 +1,72 @@
+{
+  "schema": 2,
+  "id": "jewellery",
+  "label": "Jewellery Store",
+  "name": "Biżuteria",
+  "headline": "Małe formy w metalu.",
+  "description": "Kolczyki, naszyjniki, bransoletki i pierścionki.",
+  "ink": "#4d2e38",
+  "tint": "#ffe4eb",
+  "categories": [
+    "Kolczyki",
+    "Naszyjniki",
+    "Bransoletki",
+    "Pierścionki"
+  ],
+  "products": [
+    {
+      "key": "earrings",
+      "name": "Kolczyki Pętla",
+      "price": "119",
+      "description": "Małe kolczyki koła ze stali w złotym kolorze.",
+      "category": 0,
+      "attributes": {
+        "Materiał": "Stal",
+        "Średnica": "16 mm"
+      },
+      "weight_kg": "0.015"
+    },
+    {
+      "key": "necklace",
+      "name": "Naszyjnik Medalion",
+      "price": "149",
+      "description": "Delikatny łańcuszek z okrągłą zawieszką.",
+      "category": 1,
+      "attributes": {
+        "Długość": "45 cm",
+        "Wykończenie": "Kolor złoty"
+      },
+      "weight_kg": "0.021"
+    },
+    {
+      "key": "bracelet",
+      "name": "Bransoletka Łuk",
+      "price": "189",
+      "description": "Otwarta bransoletka o gładkim profilu.",
+      "category": 2,
+      "attributes": {
+        "Materiał": "Srebro 925",
+        "Szerokość": "5 mm"
+      },
+      "weight_kg": "0.026"
+    },
+    {
+      "key": "ring",
+      "name": "Pierścionek Linia",
+      "price": "99",
+      "description": "Gładka srebrna obrączka o półokrągłym profilu.",
+      "category": 3,
+      "attributes": {
+        "Materiał": "Srebro 925",
+        "Obwód wewnętrzny (mm)": [
+          "50",
+          "52",
+          "54",
+          "56"
+        ]
+      },
+      "weight_kg": "0.008",
+      "variation_attribute": "Obwód wewnętrzny (mm)"
+    }
+  ]
+}
