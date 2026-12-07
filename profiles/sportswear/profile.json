@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "id": "sportswear",
+  "label": "Sportswear Store",
+  "name": "Odzież sportowa",
+  "headline": "Warstwa na każdy trening.",
+  "description": "Koszulki, spodenki, legginsy i kurtki do biegania i na salę.",
+  "ink": "#473022",
+  "tint": "#ffe0c0",
+  "categories": [
+    "Koszulki biegowe",
+    "Spodenki",
+    "Legginsy",
+    "Kurtki sportowe"
+  ],
+  "products": [
+    {
+      "key": "singlet",
+      "name": "Koszulka biegowa Las",
+      "price": "99",
+      "description": "Zielony top treningowy z odkrytymi ramionami.",
+      "category": 0,
+      "attributes": {
+        "Krój": "Bez rękawów",
+        "Rozmiar": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "weight_kg": "0.12",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "shorts",
+      "name": "Spodenki Sprint",
+      "price": "109",
+      "description": "Czarne spodenki z elastycznym pasem.",
+      "category": 1,
+      "attributes": {
+        "Długość nogawki wewnętrznej": "15 cm",
+        "Rozmiar": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "weight_kg": "0.18",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "leggings",
+      "name": "Legginsy Śliwka",
+      "price": "149",
+      "description": "Długie legginsy treningowe z wysokim stanem.",
+      "category": 2,
+      "attributes": {
+        "Długość": "Do kostki",
+        "Rozmiar": [
+          "XS",
+          "S",
+          "M",
+          "L"
+        ]
+      },
+      "weight_kg": "0.24",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "jacket",
+      "name": "Kurtka Wiatr",
+      "price": "229",
+      "description": "Lekka niebieska wiatrówka zapinana na zamek.",
+      "category": 3,
+      "attributes": {
+        "Zapięcie": "Zamek",
+        "Rozmiar": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "weight_kg": "0.26",
+      "variation_attribute": "Rozmiar"
+    }
+  ]
+}
