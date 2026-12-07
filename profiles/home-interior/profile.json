@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "home-interior",
+  "label": "Home & Interior Store",
+  "name": "Dom i wnętrza",
+  "headline": "Forma w dobrym świetle.",
+  "description": "Meble, oświetlenie i przedmioty o wyraźnej fakturze.",
+  "ink": "#3f342a",
+  "tint": "#f0dfc9",
+  "categories": [
+    "Meble",
+    "Oświetlenie",
+    "Dekoracje",
+    "Tekstylia",
+    "Wyposażenie wnętrz"
+  ],
+  "products": [
+    {
+      "key": "chair",
+      "name": "Fotel Luno",
+      "price": "1190",
+      "description": "Miękkie siedzisko boucle na niskiej podstawie.",
+      "category": 0,
+      "attributes": {
+        "Szerokość": "78 cm",
+        "Tapicerka": "Bouclé"
+      },
+      "weight_kg": "18"
+    },
+    {
+      "key": "lamp",
+      "name": "Lampa Aira",
+      "price": "329",
+      "description": "Ceramiczna podstawa i lniany abażur do światła bocznego.",
+      "category": 1,
+      "attributes": {
+        "Wysokość": "44 cm",
+        "Oprawka": "E27"
+      },
+      "weight_kg": "2.1"
+    },
+    {
+      "key": "vase",
+      "name": "Wazon Terra",
+      "price": "119",
+      "description": "Matowa terakota z szeroką, stabilną podstawą.",
+      "category": 2,
+      "attributes": {
+        "Wysokość": "24 cm",
+        "Materiał": "Terakota"
+      },
+      "weight_kg": "0.9"
+    },
+    {
+      "key": "cushion",
+      "name": "Poduszka Splot",
+      "price": "89",
+      "description": "Poszewka o grubym splocie z zamkiem krytym.",
+      "category": 3,
+      "attributes": {
+        "Wymiary": "45 × 45 cm",
+        "Materiał": "Bawełna"
+      },
+      "weight_kg": "0.6"
+    }
+  ]
+}
