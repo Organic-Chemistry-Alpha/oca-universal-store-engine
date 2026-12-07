@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "pharmacy",
+  "label": "Pharmacy Catalogue",
+  "name": "Produkty farmaceutyczne",
+  "headline": "Postacie i opakowania.",
+  "description": "Katalog demonstracyjny z czterema postaciami produktów i przykładami opakowań.",
+  "ink": "#194339",
+  "tint": "#d2f3e5",
+  "categories": [
+    "Tabletki",
+    "Syropy",
+    "Maści",
+    "Krople"
+  ],
+  "products": [
+    {
+      "key": "tablets",
+      "name": "Tabletki w blistrze",
+      "price": "",
+      "description": "Makieta karty katalogowej. Kartonik z przykładowym blistrem.",
+      "category": 0,
+      "attributes": {
+        "Postać": "Tabletki",
+        "Opakowanie": "Blister w kartoniku"
+      },
+      "weight_kg": "0.04"
+    },
+    {
+      "key": "syrup",
+      "name": "Syrop w butelce",
+      "price": "",
+      "description": "Makieta karty katalogowej. Butelka z ciemnego szkła z nakrętką.",
+      "category": 1,
+      "attributes": {
+        "Postać": "Syrop",
+        "Opakowanie": "Butelka szklana"
+      },
+      "weight_kg": "0.18"
+    },
+    {
+      "key": "ointment",
+      "name": "Maść w tubie",
+      "price": "",
+      "description": "Makieta karty katalogowej. Tuba z zakrętką i kartonik jednostkowy.",
+      "category": 2,
+      "attributes": {
+        "Postać": "Maść",
+        "Opakowanie": "Tuba"
+      },
+      "weight_kg": "0.06"
+    },
+    {
+      "key": "drops",
+      "name": "Krople z pipetą",
+      "price": "",
+      "description": "Makieta karty katalogowej. Bursztynowa butelka i pipeta w zakrętce.",
+      "category": 3,
+      "attributes": {
+        "Postać": "Krople",
+        "Opakowanie": "Butelka z pipetą"
+      },
+      "weight_kg": "0.08"
+    }
+  ]
+}
