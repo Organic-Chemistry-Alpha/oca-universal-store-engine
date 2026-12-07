@@ -2,7 +2,7 @@
 /**
  * Plugin Name: OCA Universal Store Engine
  * Description: Wspólny katalog i przełącznik profili branżowych WooCommerce.
- * Version: 1.0.0
+ * Version: 1.1.0
  * Author: Organic Chemistry Alpha
  * Requires at least: 6.9
  * Requires PHP: 8.3
@@ -27,7 +27,7 @@ function profiles(): array {
             continue;
         }
         $data = json_decode( file_get_contents( $file ), true );
-        if ( ! is_array( $data ) || ( $data['schema'] ?? 0 ) !== 1 || ( $data['id'] ?? '' ) !== $id ) {
+        if ( ! is_array( $data ) || ! in_array( $data['schema'] ?? 0, array( 1, 2 ), true ) || ( $data['id'] ?? '' ) !== $id ) {
             continue;
         }
         $data['dir'] = dirname( $file );

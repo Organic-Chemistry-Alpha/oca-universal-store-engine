@@ -97,23 +97,63 @@ function example_ids( string $profile ): array {
     ) );
 }
 
+// The marker belongs to an unfinished first import. Once cleared, merchant edits win.
+function finish_variations( int $parent_id, array $row ): void {
+    $axis = $row['variation_attribute'];
+    $attribute = sanitize_title( $axis );
+    $parent = wc_get_product( $parent_id );
+    foreach ( $row['attributes'][ $axis ] as $index => $value ) {
+        $sku = $parent->get_sku() . '-' . sanitize_title( $value );
+        $existing = wc_get_product_id_by_sku( $sku );
+        if ( $existing ) {
+            $child = wc_get_product( $existing );
+            if ( ! $child || ! $child->is_type( 'variation' ) || $child->get_parent_id() !== $parent_id ||
+                ( $child->get_attributes()[ $attribute ] ?? null ) !== $value ) {
+                throw new \RuntimeException( 'SKU wariantu jest już zajęte: ' . $sku );
+            }
+            continue;
+        }
+        $child = new \WC_Product_Variation();
+        $child->set_parent_id( $parent_id );
+        $child->set_attributes( array( $attribute => $value ) );
+        $child->set_sku( $sku );
+        $child->set_regular_price( $row['price'] );
+        $child->set_menu_order( $index );
+        $child->set_status( 'publish' );
+        if ( ! $child->save() ) {
+            throw new \RuntimeException( 'Nie udało się utworzyć wariantu ' . $sku );
+        }
+    }
+    \WC_Product_Variable::sync( $parent_id );
+    delete_post_meta( $parent_id, '_oca_universal_building_variants' );
+}
+
 function prepare_examples( array $pack, array $categories ): void {
     $known = array();
     foreach ( example_ids( $pack['id'] ) as $id ) {
         $known[ get_post_meta( $id, '_oca_universal_key', true ) ] = $id;
     }
     foreach ( $pack['products'] as $row ) {
+        $axis = $row['variation_attribute'] ?? '';
         if ( isset( $known[ $row['key'] ] ) ) {
+            $id = (int) $known[ $row['key'] ];
+            if ( $axis && get_post_meta( $id, '_oca_universal_building_variants', true ) && 'draft' === get_post_status( $id ) ) {
+                finish_variations( $id, $row );
+            }
             continue;
         }
         $sku = strtoupper( 'OCA-' . $pack['id'] . '-' . $row['key'] );
         if ( wc_get_product_id_by_sku( $sku ) ) {
             throw new \RuntimeException( 'SKU zajęte przez inny produkt: ' . $sku );
         }
-        $product = new \WC_Product_Simple();
+        $product = $axis ? new \WC_Product_Variable() : new \WC_Product_Simple();
         $product->set_name( $row['name'] );
         $product->set_sku( $sku );
-        $product->set_regular_price( $row['price'] );
+        if ( $axis ) {
+            $product->update_meta_data( '_oca_universal_building_variants', 'yes' );
+        } else {
+            $product->set_regular_price( $row['price'] );
+        }
         $product->set_short_description( $row['description'] );
         $product->set_category_ids( array( $categories[ $row['category'] ] ) );
         $product->set_image_id( media_id( $pack, $row['key'] ) );
@@ -121,7 +161,8 @@ function prepare_examples( array $pack, array $categories ): void {
         foreach ( $row['attributes'] as $name => $value ) {
             $attribute = new \WC_Product_Attribute();
             $attribute->set_name( $name );
-            $attribute->set_options( array( $value ) );
+            $attribute->set_options( (array) $value );
+            $attribute->set_variation( $axis === $name );
             $attribute->set_visible( true );
             $attributes[] = $attribute;
         }
@@ -135,8 +176,12 @@ function prepare_examples( array $pack, array $categories ): void {
         $product->update_meta_data( '_oca_universal_profile', $pack['id'] );
         $product->update_meta_data( '_oca_universal_key', $row['key'] );
         $product->update_meta_data( '_oca_universal_staged', 'yes' );
-        if ( ! $product->save() ) {
+        $id = $product->save();
+        if ( ! $id ) {
             throw new \RuntimeException( 'Nie udało się zapisać produktu ' . $sku );
+        }
+        if ( $axis ) {
+            finish_variations( $id, $row );
         }
     }
 }
