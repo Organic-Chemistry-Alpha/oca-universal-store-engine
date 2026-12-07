@@ -1,0 +1,16 @@
+<?php
+/**
+ * Plugin Name: OCA Profile — @LABEL@
+ * Description: Konfiguracja branżowa dla OCA Universal Store Engine.
+ * Version: 1.0.0
+ * Author: Organic Chemistry Alpha
+ * Requires at least: 6.9
+ * Requires PHP: 8.3
+ * Requires Plugins: oca-store-engine
+ * License: GPL-2.0-or-later
+ */
+defined( 'ABSPATH' ) || exit;
+add_filter( 'oca_universal_profiles', static function ( $profiles ) {
+    $profiles['@ID@'] = __DIR__ . '/profile.json';
+    return $profiles;
+} );
