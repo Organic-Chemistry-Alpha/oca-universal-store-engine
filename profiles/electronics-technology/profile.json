@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "electronics-technology",
+  "label": "Electronics & Technology Store",
+  "name": "Elektronika",
+  "headline": "Dźwięk i precyzja.",
+  "description": "Audio, sprzęt mobilny i komputery z porównywalnymi parametrami.",
+  "ink": "#162b54",
+  "tint": "#d4e4ff",
+  "categories": [
+    "Słuchawki",
+    "Akcesoria komputerowe",
+    "Smartfony",
+    "Komputery",
+    "Elektronika użytkowa"
+  ],
+  "products": [
+    {
+      "key": "headphones",
+      "name": "Słuchawki Orbit",
+      "price": "249",
+      "description": "Wokółuszne słuchawki z odpinanym przewodem.",
+      "category": 0,
+      "attributes": {
+        "Złącze": "Jack 3,5 mm",
+        "Konstrukcja": "Zamknięta"
+      },
+      "weight_kg": "0.28"
+    },
+    {
+      "key": "keyboard",
+      "name": "Klawiatura Tactile",
+      "price": "289",
+      "description": "Kompaktowa klawiatura z liniowymi przełącznikami.",
+      "category": 1,
+      "attributes": {
+        "Układ": "ANSI TKL",
+        "Złącze": "USB-C"
+      },
+      "weight_kg": "0.8"
+    },
+    {
+      "key": "phone",
+      "name": "Smartfon Vega",
+      "price": "999",
+      "description": "Srebrna obudowa i wyświetlacz OLED.",
+      "category": 2,
+      "attributes": {
+        "Pamięć": "128 GB",
+        "Ekran": "6,1 cala"
+      },
+      "weight_kg": "0.19"
+    },
+    {
+      "key": "laptop",
+      "name": "Laptop Studio 14",
+      "price": "2899",
+      "description": "Lekki komputer z aluminiową obudową i matowym ekranem.",
+      "category": 3,
+      "attributes": {
+        "RAM": "16 GB",
+        "Dysk": "512 GB SSD"
+      },
+      "weight_kg": "1.4"
+    }
+  ]
+}
