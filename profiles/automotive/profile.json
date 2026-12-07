@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "automotive",
+  "label": "Automotive Store",
+  "name": "Motoryzacja",
+  "headline": "Porządek w warsztacie.",
+  "description": "Narzędzia, części, akcesoria i kosmetyki samochodowe.",
+  "ink": "#34282a",
+  "tint": "#ffd9ca",
+  "categories": [
+    "Narzędzia",
+    "Kosmetyki samochodowe",
+    "Akcesoria pielęgnacyjne",
+    "Wyposażenie auta",
+    "Części samochodowe"
+  ],
+  "products": [
+    {
+      "key": "ratchet",
+      "name": "Grzechotka Drive",
+      "price": "109",
+      "description": "Grzechotka z przełączanym kierunkiem pracy.",
+      "category": 0,
+      "attributes": {
+        "Kwadrat": "1/2 cala",
+        "Mechanizm": "72 zęby"
+      },
+      "weight_kg": "0.52"
+    },
+    {
+      "key": "spray",
+      "name": "Płyn do wnętrza Cabin",
+      "price": "39",
+      "description": "Atomizer do czyszczenia tworzyw we wnętrzu samochodu.",
+      "category": 1,
+      "attributes": {
+        "Pojemność": "500 ml",
+        "Aplikator": "Atomizer"
+      },
+      "weight_kg": "0.55"
+    },
+    {
+      "key": "cloth",
+      "name": "Mikrofibra Detail",
+      "price": "19",
+      "description": "Miękka ściereczka do pielęgnacji powierzchni.",
+      "category": 2,
+      "attributes": {
+        "Wymiar": "40 × 40 cm",
+        "Gramatura": "350 g/m²"
+      },
+      "weight_kg": "0.06"
+    },
+    {
+      "key": "liner",
+      "name": "Dywanik Universal",
+      "price": "79",
+      "description": "Gumowy dywanik do docięcia zgodnie z wymiarem podłogi.",
+      "category": 3,
+      "attributes": {
+        "Materiał": "Guma",
+        "Dopasowanie": "Do docięcia"
+      },
+      "weight_kg": "1.6"
+    }
+  ]
+}
