@@ -1,8 +1,10 @@
 # OCA Universal Store Engine
 
+[Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
+
 Jeden silnik WooCommerce i 18 wymiennych konfiguracji branżowych. W panelu wybierasz branżę, a ta sama strona sklepu wczytuje jej kolekcję, kategorie, zdjęcia oraz paletę kolorów. Każdy profil zawiera cztery opcjonalne karty przykładowych produktów z atrybutami zapisanymi w WooCommerce.
 
-**[Pobierz kompletny zestaw 1.1.0](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/OCA-Store-Kit-1.1.0.zip)** · [Instalacja krok po kroku](INSTALL-PL.md) · [Sumy kontrolne](dist/v1.1.0/SHA256SUMS.txt)
+**[Pobierz kompletny zestaw 1.1.1](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/OCA-Store-Kit-1.1.1.zip)** · [Instalacja krok po kroku](INSTALL-PL.md) · [Sumy kontrolne](dist/v1.1.1/SHA256SUMS.txt)
 
 ![Widok przykładowego sklepu z modą na komputerze](preview-fashion.webp)
 
@@ -10,33 +12,33 @@ Jeden silnik WooCommerce i 18 wymiennych konfiguracji branżowych. W panelu wybi
 
 ## Paczki instalacyjne
 
-Zainstaluj WooCommerce, następnie [wtyczkę silnika](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-store-engine.zip) i jeden wybrany profil. [Wspólny motyw blokowy](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-store-theme.zip) jest opcjonalny. W panelu **Narzędzia → OCA Store Engine** wybierz branżę i kliknij **Zastosuj profil**.
+Zainstaluj WooCommerce, następnie [wtyczkę silnika](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-store-engine.zip) i jeden wybrany profil. [Wspólny motyw blokowy](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-store-theme.zip) jest opcjonalny. W panelu **Narzędzia → OCA Store Engine** wybierz branżę i kliknij **Zastosuj profil**.
 
 | Konfiguracja | Przykłady asortymentu | Instalator |
 |---|---|---|
-| Luxury Fashion Store | Zegarki, Torebki, Okulary, Galanteria skórzana, Biżuteria, Odzież | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-luxury-fashion.zip) |
-| Beauty & Cosmetics Store | Perfumy, Kremy, Makijaż, Olejki, Pielęgnacja | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-beauty-cosmetics.zip) |
-| Home & Interior Store | Meble, Oświetlenie, Dekoracje, Tekstylia, Wyposażenie wnętrz | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-home-interior.zip) |
-| Electronics & Technology Store | Słuchawki, Akcesoria komputerowe, Smartfony, Komputery, Elektronika użytkowa | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-electronics-technology.zip) |
-| Sport & Fitness Store | Sprzęt siłowy, Maty treningowe, Akcesoria fitness, Odzież sportowa | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-sport-fitness.zip) |
-| Automotive Store | Narzędzia, Kosmetyki samochodowe, Akcesoria pielęgnacyjne, Wyposażenie auta, Części samochodowe | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-automotive.zip) |
-| Pet Shop | Miski i wyposażenie, Zabawki, Karmy, Akcesoria spacerowe | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-pet-shop.zip) |
-| Digital Products Store | Szablony, E-booki, Kursy, Oprogramowanie i paczki ZIP | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-digital-products.zip) |
+| Luxury Fashion Store | Zegarki, Torebki, Okulary, Galanteria skórzana, Biżuteria, Odzież | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-luxury-fashion.zip) |
+| Beauty & Cosmetics Store | Perfumy, Kremy, Makijaż, Olejki, Pielęgnacja | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-beauty-cosmetics.zip) |
+| Home & Interior Store | Meble, Oświetlenie, Dekoracje, Tekstylia, Wyposażenie wnętrz | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-home-interior.zip) |
+| Electronics & Technology Store | Słuchawki, Akcesoria komputerowe, Smartfony, Komputery, Elektronika użytkowa | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-electronics-technology.zip) |
+| Sport & Fitness Store | Sprzęt siłowy, Maty treningowe, Akcesoria fitness, Odzież sportowa | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-sport-fitness.zip) |
+| Automotive Store | Narzędzia, Kosmetyki samochodowe, Akcesoria pielęgnacyjne, Wyposażenie auta, Części samochodowe | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-automotive.zip) |
+| Pet Shop | Miski i wyposażenie, Zabawki, Karmy, Akcesoria spacerowe | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-pet-shop.zip) |
+| Digital Products Store | Szablony, E-booki, Kursy, Oprogramowanie i paczki ZIP | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-digital-products.zip) |
 
 ## Nowe profile w 1.1.0
 
 | Konfiguracja | Produkty demonstracyjne | Instalator |
 |---|---|---|
-| Odzież i akcesoria | T-shirt Alba, Koszula Oxford, Spodnie Twill, Czapka Rondo | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-apparel-accessories.zip) |
-| Obuwie | Sneakersy Corsa, Mokasyny Nola, Buty trekkingowe Skała, Sandały Lido | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-footwear.zip) |
-| Produkty farmaceutyczne | Tabletki w blistrze, Syrop w butelce, Maść w tubie, Krople z pipetą | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-pharmacy.zip) |
-| Książki, płyty i filmy | Album Papier i forma, Winyl Nocne pasma, Album CD Przestrzeń, Film Światło miasta | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-books-music-film.zip) |
-| RTV i AGD | Telewizor Panorama 43, Czajnik Stal, Toster Duo, Radio Fala | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-av-appliances.zip) |
-| Odzież sportowa | Koszulka biegowa Las, Spodenki Sprint, Legginsy Śliwka, Kurtka Wiatr | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-sportswear.zip) |
-| Żywność | Płatki owsiane górskie, Miód wielokwiatowy, Makaron świderki, Jabłka czerwone | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-groceries.zip) |
-| Smartfony i akcesoria | Smartfon Nova 6, Etui Nova 6, Przewód Plecionka C, Ładowarka Mini 30 | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-smartphones-accessories.zip) |
-| Biżuteria | Kolczyki Pętla, Naszyjnik Medalion, Bransoletka Łuk, Pierścionek Linia | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-jewellery.zip) |
-| Artykuły dziecięce | Drewniana piramida, Otulacz Mięta, Śliniak Morela, Plecak Łąka | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.0/oca-profile-kids-essentials.zip) |
+| Odzież i akcesoria | T-shirt Alba, Koszula Oxford, Spodnie Twill, Czapka Rondo | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-apparel-accessories.zip) |
+| Obuwie | Sneakersy Corsa, Mokasyny Nola, Buty trekkingowe Skała, Sandały Lido | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-footwear.zip) |
+| Produkty farmaceutyczne | Tabletki w blistrze, Syrop w butelce, Maść w tubie, Krople z pipetą | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-pharmacy.zip) |
+| Książki, płyty i filmy | Album Papier i forma, Winyl Nocne pasma, Album CD Przestrzeń, Film Światło miasta | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-books-music-film.zip) |
+| RTV i AGD | Telewizor Panorama 43, Czajnik Stal, Toster Duo, Radio Fala | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-av-appliances.zip) |
+| Odzież sportowa | Koszulka biegowa Las, Spodenki Sprint, Legginsy Śliwka, Kurtka Wiatr | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-sportswear.zip) |
+| Żywność | Płatki owsiane górskie, Miód wielokwiatowy, Makaron świderki, Jabłka czerwone | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-groceries.zip) |
+| Smartfony i akcesoria | Smartfon Nova 6, Etui Nova 6, Przewód Plecionka C, Ładowarka Mini 30 | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-smartphones-accessories.zip) |
+| Biżuteria | Kolczyki Pętla, Naszyjnik Medalion, Bransoletka Łuk, Pierścionek Linia | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-jewellery.zip) |
+| Artykuły dziecięce | Drewniana piramida, Otulacz Mięta, Śliniak Morela, Plecak Łąka | [Pobierz ZIP](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/oca-profile-kids-essentials.zip) |
 
 W dotychczasowym zestawie są również **Beauty & Cosmetics** (kosmetyki i perfumy) oraz **Home & Interior** (meble i wystrój wnętrz).
 
@@ -48,7 +50,7 @@ W dotychczasowym zestawie są również **Beauty & Cosmetics** (kosmetyki i perf
 - W sklepach odzieżowych, obuwniczym i jubilerskim 12 przykładowych produktów ma po cztery warianty WooCommerce. Klient wybiera rozmiar na karcie produktu. Każdy wariant ma własny SKU, a sprzedawca może niezależnie edytować jego cenę i dostępność.
 - Cztery karty profilu farmaceutycznego pokazują postacie i opakowania. Import tworzy je bez ceny. WooCommerce wyświetla je w katalogu i pomija możliwość zakupu. To demonstracja wyglądu katalogu.
 - Po zmianie profilu poprzednie przykłady trafiają do szkiców. Gdy wracasz, silnik przywraca wcześniej opublikowane przykłady z tymi samymi identyfikatorami. Ceny, zmienione nazwy i zdjęcia pozostają edytowalne. Własne produkty włączysz do kolekcji przez przypisanie kategorii.
-- Sklep i treści demonstracyjne tego wydania są w języku polskim. WordPress i WooCommerce używają ustawień języka danej witryny.
+- Dokumentacja jest dostępna w czterech językach. Panel OCA i przykładowy katalog są po polsku. WordPress i WooCommerce używają ustawień języka danej witryny.
 
 ## Kod źródłowy
 
@@ -59,13 +61,13 @@ W dotychczasowym zestawie są również **Beauty & Cosmetics** (kosmetyki i perf
 | [theme](theme) | Motyw blokowy z nagłówkiem sklepu, koszykiem i szablonami |
 | [tools](tools) | Szablon rejestracji profilu i powtarzalne budowanie paczek za pomocą Pythona 3 |
 | [tests](tests) | Test integracyjny profili do uruchomienia przez WP-CLI na jednorazowej instalacji |
-| [dist/v1.1.0](dist/v1.1.0) | Aktualne instalatory, zestaw zbiorczy i SHA-256 |
+| [dist/v1.1.1](dist/v1.1.1) | Aktualne instalatory, zestaw zbiorczy i SHA-256 |
 
-Aby zmienić ofertę startową, edytuj `profiles/<branża>/profile.json`. Zdjęcia i pliki znajdują się obok manifestu. Uruchom `python3 tools/build.py` z głównego katalogu repozytorium. Na systemie z narzędziem sha256sum wejdź do katalogu `dist/v1.1.0` i wykonaj `sha256sum -c SHA256SUMS.txt`.
+Aby zmienić ofertę startową, edytuj `profiles/<branża>/profile.json`. Zdjęcia i pliki znajdują się obok manifestu. Uruchom `python3 tools/build.py` z głównego katalogu repozytorium. Na systemie z narzędziem sha256sum wejdź do katalogu `dist/v1.1.1` i wykonaj `sha256sum -c SHA256SUMS.txt`.
 
 ## Testy i pochodzenie
 
-Środowisko testowe: WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4.27 i MariaDB 11.8.9. W instalacji aktualizowanej z 1.0.0 zachowano 32 istniejące identyfikatory produktów i ręcznie zmienioną cenę. Test integracyjny potwierdził 18 profili, 72 produkty i 48 wariantów. Wszystkie 10 nowych branż przełączono w panelu administratora. Przy szerokości ekranu 390 px wybrano rozmiar EU 39 i potwierdzono identyfikator tego wariantu w koszyku gościa. Kroki aktualizacji z poprzedniego wydania opisuje instrukcja instalacji.
+Środowisko testowe: WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4.27 i MariaDB 11.8.9. W instalacji aktualizowanej z 1.0.0 zachowano 32 istniejące identyfikatory produktów i ręcznie zmienioną cenę. Test integracyjny potwierdził 18 profili, 72 produkty i 48 wariantów. Wszystkie 10 nowych branż przełączono w panelu administratora. Przy szerokości ekranu 390 px wybrano rozmiar EU 39 i potwierdzono identyfikator tego wariantu w koszyku gościa. Wydanie 1.1.1 dodaje dokumentację w czterech językach. Zawiera te same 20 instalatorów co wydanie 1.1.0.
 
 Test integracyjny wymaga jednorazowej instalacji WordPressa z aktywnym WooCommerce, silnikiem i osiemnastoma wtyczkami profilowymi. Polecenie `OCA_DISPOSABLE_TEST=1 wp eval-file tests/profiles.php` przełącza profile, importuje produkty i modyfikuje cenę przykładu. Użyj wyłącznie bazy przeznaczonej do testów.
 

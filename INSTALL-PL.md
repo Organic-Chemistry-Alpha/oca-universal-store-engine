@@ -1,8 +1,10 @@
 # Zainstaluj wybraną branżę
 
+[Polski](INSTALL-PL.md) · [English](INSTALL-EN.md) · [Deutsch](INSTALL-DE.md) · [Українська](INSTALL-UK.md)
+
 Pakiet przeznaczony jest dla WordPressa z WooCommerce. Przygotuj WordPress 6.9 lub nowszy, PHP 8.3 lub nowszy i bazę MySQL/MariaDB z tabelami InnoDB. Wydanie sprawdzano na zestawie opisanym w README repozytorium. Na istniejącym sklepie wykonaj kopię zapasową przed zmianą motywu lub strony startowej.
 
-1. Rozpakuj **OCA-Store-Kit-1.1.0.zip** na komputerze lub telefonie. Wewnątrz są mniejsze ZIP-y, które wgrywasz do WordPressa osobno.
+1. Rozpakuj **OCA-Store-Kit-1.1.1.zip** na komputerze lub telefonie. Wewnątrz są mniejsze ZIP-y, które wgrywasz do WordPressa osobno.
 2. W **Wtyczki → Dodaj wtyczkę** zainstaluj i włącz WooCommerce. Skonfiguruj kraj i walutę. Przykładowe ceny przygotowano dla PLN. Przy innej walucie przykłady otrzymają te same wartości liczbowe w walucie sklepu.
 3. W **Wtyczki → Dodaj wtyczkę → Wyślij wtyczkę na serwer** zainstaluj i włącz **oca-store-engine.zip**. Tą samą drogą zainstaluj i włącz wybrany **oca-profile-….zip**. Możesz włączyć kilka paczek profilowych równocześnie.
 4. Jeśli chcesz użyć motywu OCA, w **Wygląd → Motywy → Dodaj motyw → Wyślij motyw** zainstaluj i włącz **oca-store-theme.zip**. Rdzeń działa również z motywami wyświetlającymi treść strony i obsługującymi WooCommerce.
@@ -16,9 +18,12 @@ Włącz kolejną wtyczkę profilową i wybierz ją w tym samym panelu. Strona ka
 
 Przed wyłączeniem aktywnej wtyczki branżowej wybierz kolejny profil. Po wyłączeniu aktywnej wtyczki jej treść pozostaje w WordPressie, a katalog pokaże komunikat o przygotowaniu. Ponowne włączenie przywraca profil. Poprzednią stronę startową możesz wybrać w **Ustawienia → Czytanie**. W razie braku stron systemowych użyj **WooCommerce → Status → Narzędzia** do utworzenia stron sklepu, koszyka i kasy.
 
+## Aktualizacja z 1.1.0
+
+Jeśli sklep korzysta już z zestawu 1.1.0, możesz od razu użyć nowych instrukcji. Wszystkie 20 instalatorów ma te same sumy kontrolne w obu wydaniach.
 
 ## Aktualizacja z 1.0.0
 
-1. Pobierz i rozpakuj zestaw 1.1.0. W panelu wgraj nową wersję wtyczki **oca-store-engine.zip** i wybierz **Zastąp obecnie zainstalowaną przesłaną wersją**. Identyfikator wtyczki i ustawienia pozostają te same. Zrób to przed włączeniem nowych profili.
+1. Pobierz i rozpakuj zestaw 1.1.1. W panelu wgraj nową wersję wtyczki **oca-store-engine.zip** i wybierz **Zastąp obecnie zainstalowaną przesłaną wersją**. Identyfikator wtyczki i ustawienia pozostają te same. Zrób to przed włączeniem nowych profili.
 2. Możesz zachować dotychczasowy motyw i osiem profili 1.0.0. Zainstaluj tylko potrzebną nową wtyczkę branżową. Wybierz ją w **Narzędzia → OCA Store Engine**. Dotychczasowy katalog pozostaje pod własnym adresem do czasu zastosowania nowej branży.
 3. Na karcie produktu z rozmiarami w **Produkty → Dane produktu → Warianty** ustaw cenę lub zapas dla konkretnego SKU. Przykładowe ceny są w walucie skonfigurowanej w sklepie. Cztery przykłady w profilu farmaceutycznym są makietami bez cen i bez możliwości zakupu.
