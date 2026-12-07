@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "digital-products",
+  "label": "Digital Products Store",
+  "name": "Produkty cyfrowe",
+  "headline": "Pliki do własnych projektów.",
+  "description": "Szablony, publikacje, kursy i narzędzia z dostawą do pobrania.",
+  "ink": "#35274c",
+  "tint": "#e9d8ff",
+  "categories": [
+    "Szablony",
+    "E-booki",
+    "Kursy",
+    "Oprogramowanie i paczki ZIP"
+  ],
+  "products": [
+    {
+      "key": "templates",
+      "name": "Szablon planu projektu",
+      "price": "19",
+      "description": "Edytowalny arkusz CSV z przykładowym planem projektu.",
+      "category": 0,
+      "attributes": {
+        "Format": "CSV",
+        "Kodowanie": "UTF-8"
+      },
+      "file": "plan.csv"
+    },
+    {
+      "key": "ebook",
+      "name": "E-book o kompozycji",
+      "price": "29",
+      "description": "Krótki przewodnik PDF z ćwiczeniem kompozycji strony.",
+      "category": 1,
+      "attributes": {
+        "Format": "PDF",
+        "Język": "Polski"
+      },
+      "file": "kompozycja.pdf"
+    },
+    {
+      "key": "course",
+      "name": "Minikurs palet barwnych",
+      "price": "39",
+      "description": "Trzy ćwiczenia z doboru kolorów i karta pracy w archiwum.",
+      "category": 2,
+      "attributes": {
+        "Format": "ZIP",
+        "Lekcje": "3"
+      },
+      "file": "minikurs.zip"
+    },
+    {
+      "key": "software",
+      "name": "Kalkulator marży",
+      "price": "25",
+      "description": "Samodzielny kalkulator w HTML działający lokalnie w przeglądarce.",
+      "category": 3,
+      "attributes": {
+        "Format": "ZIP",
+        "Wymagania": "Przeglądarka"
+      },
+      "file": "kalkulator.zip"
+    }
+  ]
+}
