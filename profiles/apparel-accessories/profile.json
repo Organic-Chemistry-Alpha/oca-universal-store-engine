@@ -1,0 +1,84 @@
+{
+  "schema": 2,
+  "id": "apparel-accessories",
+  "label": "Apparel & Accessories",
+  "name": "Odzież i akcesoria",
+  "headline": "Ubrania na co dzień.",
+  "description": "Bawełna, proste kroje i dodatki do codziennej garderoby.",
+  "ink": "#573025",
+  "tint": "#ffdfc8",
+  "categories": [
+    "T-shirty",
+    "Koszule",
+    "Spodnie",
+    "Nakrycia głowy"
+  ],
+  "products": [
+    {
+      "key": "tee",
+      "name": "T-shirt Alba",
+      "price": "79",
+      "description": "Koszulka z krótkim rękawem, w kolorze kości słoniowej.",
+      "category": 0,
+      "attributes": {
+        "Materiał": "Bawełna",
+        "Rozmiar": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "weight_kg": "0.19",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "shirt",
+      "name": "Koszula Oxford",
+      "price": "169",
+      "description": "Błękitna koszula z kołnierzykiem i długim rękawem.",
+      "category": 1,
+      "attributes": {
+        "Tkanina": "Oxford",
+        "Rozmiar": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      },
+      "weight_kg": "0.32",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "trousers",
+      "name": "Spodnie Twill",
+      "price": "189",
+      "description": "Oliwkowe spodnie o prostych nogawkach z kieszeniami.",
+      "category": 2,
+      "attributes": {
+        "Tkanina": "Twill bawełniany",
+        "Rozmiar": [
+          "36",
+          "38",
+          "40",
+          "42"
+        ]
+      },
+      "weight_kg": "0.48",
+      "variation_attribute": "Rozmiar"
+    },
+    {
+      "key": "cap",
+      "name": "Czapka Rondo",
+      "price": "59",
+      "description": "Granatowa czapka z daszkiem i regulacją z tyłu.",
+      "category": 3,
+      "attributes": {
+        "Materiał": "Bawełna",
+        "Obwód": "54–60 cm"
+      },
+      "weight_kg": "0.1"
+    }
+  ]
+}
