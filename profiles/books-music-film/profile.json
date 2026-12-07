@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "books-music-film",
+  "label": "Books, Music & Film",
+  "name": "Książki, płyty i filmy",
+  "headline": "Na półce i na ekranie.",
+  "description": "Publikacje papierowe, winyle, płyty CD i wydania filmowe na Blu-ray.",
+  "ink": "#203a53",
+  "tint": "#d5edff",
+  "categories": [
+    "Książki",
+    "Winyle",
+    "Płyty CD",
+    "Filmy Blu-ray"
+  ],
+  "products": [
+    {
+      "key": "book",
+      "name": "Album Papier i forma",
+      "price": "89",
+      "description": "Przykładowy album o projektowaniu, w twardej oprawie.",
+      "category": 0,
+      "attributes": {
+        "Oprawa": "Twarda",
+        "Liczba stron": "144"
+      },
+      "weight_kg": "0.75"
+    },
+    {
+      "key": "vinyl",
+      "name": "Winyl Nocne pasma",
+      "price": "109",
+      "description": "Przykładowe wydanie muzyczne na winylu z ilustrowaną kopertą.",
+      "category": 1,
+      "attributes": {
+        "Nośnik": "LP 12 cali",
+        "Prędkość": "33⅓ obr./min"
+      },
+      "weight_kg": "0.32"
+    },
+    {
+      "key": "cd",
+      "name": "Album CD Przestrzeń",
+      "price": "49",
+      "description": "Przykładowa płyta w przezroczystym pudełku typu jewel case.",
+      "category": 2,
+      "attributes": {
+        "Nośnik": "Audio CD",
+        "Liczba płyt": "1"
+      },
+      "weight_kg": "0.1"
+    },
+    {
+      "key": "bluray",
+      "name": "Film Światło miasta",
+      "price": "59",
+      "description": "Przykładowa edycja filmu na dysku optycznym.",
+      "category": 3,
+      "attributes": {
+        "Nośnik": "Blu-ray",
+        "Napisy": "Polskie"
+      },
+      "weight_kg": "0.12"
+    }
+  ]
+}
