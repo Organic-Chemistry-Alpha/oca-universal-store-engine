@@ -1,0 +1,103 @@
+{
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "layout": {
+      "contentSize": "48rem",
+      "wideSize": "76rem"
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "ink",
+          "name": "Ink",
+          "color": "#201d18"
+        },
+        {
+          "slug": "paper",
+          "name": "Paper",
+          "color": "#fffdf8"
+        },
+        {
+          "slug": "accent",
+          "name": "Accent",
+          "color": "#76551b"
+        },
+        {
+          "slug": "wash",
+          "name": "Wash",
+          "color": "#f5efe5"
+        },
+        {
+          "slug": "gold",
+          "name": "Gold",
+          "color": "#dca638"
+        }
+      ]
+    },
+    "spacing": {
+      "units": [
+        "px",
+        "em",
+        "rem",
+        "%",
+        "vw"
+      ]
+    },
+    "typography": {
+      "fluid": true,
+      "fontFamilies": [
+        {
+          "slug": "system",
+          "name": "System Sans",
+          "fontFamily": "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+        }
+      ]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "#fffdf8",
+      "text": "#201d18"
+    },
+    "typography": {
+      "fontFamily": "var:preset|font-family|system",
+      "lineHeight": "1.55"
+    },
+    "spacing": {
+      "blockGap": "1.3rem",
+      "padding": {
+        "left": "clamp(1rem, 3vw, 3rem)",
+        "right": "clamp(1rem, 3vw, 3rem)"
+      }
+    },
+    "elements": {
+      "link": {
+        "color": {
+          "text": "#76551b"
+        }
+      },
+      "button": {
+        "color": {
+          "background": "#76551b",
+          "text": "#ffffff"
+        },
+        "border": {
+          "radius": "0.4rem"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    {
+      "name": "header",
+      "title": "Header",
+      "area": "header"
+    },
+    {
+      "name": "footer",
+      "title": "Footer",
+      "area": "footer"
+    }
+  ]
+}

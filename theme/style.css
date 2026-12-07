@@ -1,0 +1,24 @@
+/*
+Theme Name: OCA Universal Store Theme
+Author: Community Store contributors
+Description: Motyw blokowy dla ośmiu profili OCA.
+Version: 1.0.0
+Requires at least: 6.9
+Requires PHP: 8.3
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+*/
+.wp-site-blocks{min-height:100vh}
+.wp-site-blocks > main{min-height:52vh}
+.wp-site-blocks a{text-underline-offset:.18em}
+.wp-site-blocks :focus-visible{outline:3px solid var(--wp--preset--color--accent);outline-offset:3px}
+.wp-block-site-title a{text-decoration:none}
+.wp-block-woocommerce-customer-account a{color:inherit}
+
+/* Adapted 2026-12-07 for the universal storefront. */
+.wp-site-blocks>header{padding-block:1.05rem}
+body:has(.oca-store) main>.wp-block-post-title{display:none}
+.wp-block-site-title{font-weight:650;letter-spacing:-.035em}
+@media (max-width:600px){
+  .wp-site-blocks>header,.wp-site-blocks>main,.wp-site-blocks>footer{padding-inline:1rem;box-sizing:border-box}
+}
