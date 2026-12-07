@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "kids-essentials",
+  "label": "Kids & Baby Store",
+  "name": "Artykuły dziecięce",
+  "headline": "Małe rzeczy na co dzień.",
+  "description": "Tekstylia, zabawki oraz akcesoria do posiłku i na spacer.",
+  "ink": "#344b34",
+  "tint": "#fff1b8",
+  "categories": [
+    "Zabawki",
+    "Tekstylia dziecięce",
+    "Akcesoria do posiłku",
+    "Plecaki"
+  ],
+  "products": [
+    {
+      "key": "stacker",
+      "name": "Drewniana piramida",
+      "price": "79",
+      "description": "Drewniane krążki do układania na podstawie.",
+      "category": 0,
+      "attributes": {
+        "Materiał": "Drewno",
+        "Liczba krążków": "5"
+      },
+      "weight_kg": "0.43"
+    },
+    {
+      "key": "swaddle",
+      "name": "Otulacz Mięta",
+      "price": "59",
+      "description": "Miętowy otulacz z bawełnianego muślinu.",
+      "category": 1,
+      "attributes": {
+        "Wymiary": "100 × 100 cm",
+        "Tkanina": "Muślin"
+      },
+      "weight_kg": "0.22"
+    },
+    {
+      "key": "bib",
+      "name": "Śliniak Morela",
+      "price": "35",
+      "description": "Silikonowy śliniak z kieszonką i regulowanym zapięciem.",
+      "category": 2,
+      "attributes": {
+        "Materiał": "Silikon",
+        "Zapięcie": "Regulowane"
+      },
+      "weight_kg": "0.1"
+    },
+    {
+      "key": "backpack",
+      "name": "Plecak Łąka",
+      "price": "99",
+      "description": "Zielony plecak dziecięcy z przednią kieszenią.",
+      "category": 3,
+      "attributes": {
+        "Pojemność": "6 l",
+        "Zapięcie": "Zamek"
+      },
+      "weight_kg": "0.25"
+    }
+  ]
+}
