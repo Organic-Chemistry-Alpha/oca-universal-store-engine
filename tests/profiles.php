@@ -8,8 +8,9 @@ function oca_assert( $ok, $message ) {
     if ( ! $ok ) { throw new RuntimeException( $message ); }
 }
 $packs = OCA\Universal\profiles();
-oca_assert( 8 === count( $packs ), 'Expected 8 active profile plugins' );
+oca_assert( 18 === count( $packs ), 'Expected 18 active profile plugins' );
 $previous = array();
+$variant_count = 0;
 foreach ( $packs as $id => $pack ) {
     oca_assert( OCA\Universal\activate_profile( $id, true, true ), $id );
     $ids = OCA\Universal\example_ids( $id );
@@ -19,6 +20,18 @@ foreach ( $packs as $id => $pack ) {
         $p = wc_get_product( $pid );
         oca_assert( 'publish' === $p->get_status() && $p->get_image_id() && is_file( get_attached_file( $p->get_image_id() ) ), 'Missing image or product' );
         oca_assert( count( $p->get_attributes() ) === 2, 'Product attributes' );
+        if ( $p->is_type( 'variable' ) ) {
+            $children = $p->get_children();
+            oca_assert( count( $children ) === 4, 'Four size choices on ' . $p->get_name() );
+            foreach ( $children as $cid ) {
+                $child = wc_get_product( $cid );
+                oca_assert( $child->is_purchasable() && $child->get_sku() && count( $child->get_attributes() ) === 1, 'Usable variation' );
+            }
+            $variant_count += count( $children );
+        }
+        if ( 'pharmacy' === $id ) {
+            oca_assert( '' === $p->get_price() && ! $p->is_purchasable(), 'Catalogue sample became purchasable' );
+        }
         if ( 'digital-products' === $id ) {
             $downloads = $p->get_downloads();
             oca_assert( $p->is_virtual() && $p->is_downloadable() && 1 === count( $downloads ), 'Digital flags or file' );
@@ -36,6 +49,7 @@ foreach ( $packs as $id => $pack ) {
     $previous = $ids;
     WP_CLI::log( $id . ' — OK' );
 }
+oca_assert( 48 === $variant_count, 'Expected 48 child variations' );
 $ids = OCA\Universal\example_ids( 'luxury-fashion' );
 $product = wc_get_product( $ids[0] );
 $product->set_regular_price( '723.45' );
@@ -43,4 +57,4 @@ $product->save();
 oca_assert( OCA\Universal\activate_profile( 'luxury-fashion', true, true ), 'Return to fashion' );
 oca_assert( '723.45' === wc_get_product( $ids[0] )->get_regular_price(), 'Preserve manual change' );
 oca_assert( (int) get_option( 'page_on_front' ) === (int) get_option( OCA\Universal\PAGE ), 'Front page' );
-WP_CLI::success( '8 profiles, 32 products, repeat import, switch and restore verified.' );
+WP_CLI::success( '18 profiles, 72 products and 48 variations, repeat import, switch and restore verified.' );
