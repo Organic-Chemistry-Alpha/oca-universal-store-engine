@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "id": "luxury-fashion",
+  "label": "Luxury Fashion Store",
+  "name": "Moda i akcesoria",
+  "headline": "Detale, które zostają.",
+  "description": "Zegarki, galanteria i dodatki w ciepłych odcieniach skóry i metalu.",
+  "ink": "#281c17",
+  "tint": "#f5e1b5",
+  "categories": [
+    "Zegarki",
+    "Torebki",
+    "Okulary",
+    "Galanteria skórzana",
+    "Biżuteria",
+    "Odzież"
+  ],
+  "products": [
+    {
+      "key": "watch",
+      "name": "Zegarek Meridian",
+      "price": "489",
+      "description": "Koperta ze stali, czarna tarcza i wymienny pasek.",
+      "category": 0,
+      "attributes": {
+        "Średnica koperty": "40 mm",
+        "Mechanizm": "Kwarcowy"
+      },
+      "weight_kg": "0.12"
+    },
+    {
+      "key": "bag",
+      "name": "Torebka Forma",
+      "price": "359",
+      "description": "Model do ręki z dwiema komorami i regulowanym paskiem.",
+      "category": 1,
+      "attributes": {
+        "Materiał": "Skóra",
+        "Szerokość": "26 cm"
+      },
+      "weight_kg": "0.7"
+    },
+    {
+      "key": "glasses",
+      "name": "Okulary Alto",
+      "price": "199",
+      "description": "Czarne oprawki z acetatu z klasycznym prostokątnym frontem.",
+      "category": 2,
+      "attributes": {
+        "Materiał oprawki": "Acetat",
+        "Szerokość soczewki": "51 mm"
+      },
+      "weight_kg": "0.09"
+    },
+    {
+      "key": "belt",
+      "name": "Pasek Sella",
+      "price": "149",
+      "description": "Brązowy pasek skórzany z metalową klamrą.",
+      "category": 3,
+      "attributes": {
+        "Długość": "100 cm",
+        "Szerokość": "35 mm"
+      },
+      "weight_kg": "0.18"
+    }
+  ]
+}
