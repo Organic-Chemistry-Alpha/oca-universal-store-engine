@@ -5,7 +5,8 @@ from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED
 import json
 
 ROOT = Path(__file__).resolve().parents[1]
-VERSION = '1.1.0'
+VERSION = '1.1.1'
+PROFILE_VERSIONS = {1: '1.0.0', 2: '1.1.0'}
 OUT = ROOT / 'dist' / ('v' + VERSION)
 OUT.mkdir(parents=True, exist_ok=True)
 DATE = (2026, 12, 7, 0, 0, 0)
@@ -41,12 +42,14 @@ def build():
         slug = 'oca-profile-' + cfg['id']
         entries = files(path.parent)
         header = template.replace('@LABEL@', cfg['label']).replace('@ID@', cfg['id'])
-        version = VERSION if cfg['schema'] == 2 else '1.0.0'
+        version = PROFILE_VERSIONS[cfg['schema']]
         entries[slug + '.php'] = header.replace('@VERSION@', version).encode()
         packages.append(plugin(slug, entries))
     sums = ''.join(sha256(f.read_bytes()).hexdigest() + '  ' + f.name + '\n' for f in packages)
+    guides = {name: (ROOT / name).read_bytes() for name in
+              ('START-HERE.md', 'INSTALL-PL.md', 'INSTALL-EN.md', 'INSTALL-DE.md', 'INSTALL-UK.md')}
     kit = archive(f'OCA-Store-Kit-{VERSION}.zip', {**{f.name: f.read_bytes() for f in packages},
-                  'ZACZNIJ-TUTAJ.md': (ROOT / 'INSTALL-PL.md').read_bytes(),
+                  **guides, 'ZACZNIJ-TUTAJ.md': guides['INSTALL-PL.md'],
                   'SHA256SUMS.txt': sums.encode()})
     (OUT / 'SHA256SUMS.txt').write_text(sums + sha256(kit.read_bytes()).hexdigest() + '  ' + kit.name + '\n')
 
