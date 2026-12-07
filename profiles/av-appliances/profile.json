@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "av-appliances",
+  "label": "TV, Audio & Appliances",
+  "name": "RTV i AGD",
+  "headline": "Sprzęt do domu.",
+  "description": "Telewizory, radia i małe urządzenia kuchenne z parametrami na karcie produktu.",
+  "ink": "#303638",
+  "tint": "#e1ecec",
+  "categories": [
+    "Telewizory",
+    "Czajniki",
+    "Tostery",
+    "Radia"
+  ],
+  "products": [
+    {
+      "key": "tv",
+      "name": "Telewizor Panorama 43",
+      "price": "1399",
+      "description": "Ekran do salonu na dwóch nóżkach.",
+      "category": 0,
+      "attributes": {
+        "Przekątna": "43 cale",
+        "Rozdzielczość": "3840 × 2160"
+      },
+      "weight_kg": "7.4"
+    },
+    {
+      "key": "kettle",
+      "name": "Czajnik Stal",
+      "price": "139",
+      "description": "Czajnik elektryczny z uchwytem i obrotową podstawą.",
+      "category": 1,
+      "attributes": {
+        "Pojemność": "1,7 l",
+        "Moc": "2000 W"
+      },
+      "weight_kg": "1.12"
+    },
+    {
+      "key": "toaster",
+      "name": "Toster Duo",
+      "price": "159",
+      "description": "Kompaktowy toster z dwiema szczelinami na pieczywo.",
+      "category": 2,
+      "attributes": {
+        "Liczba szczelin": "2",
+        "Moc": "800 W"
+      },
+      "weight_kg": "1.23"
+    },
+    {
+      "key": "radio",
+      "name": "Radio Fala",
+      "price": "119",
+      "description": "Przenośne radio z pokrętłem strojenia i anteną teleskopową.",
+      "category": 3,
+      "attributes": {
+        "Pasmo": "FM",
+        "Zasilanie": "Baterie AA"
+      },
+      "weight_kg": "0.44"
+    }
+  ]
+}
