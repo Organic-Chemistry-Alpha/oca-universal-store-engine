@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "smartphones-accessories",
+  "label": "Smartphones & Accessories",
+  "name": "Smartfony i akcesoria",
+  "headline": "Wszystko pod ręką.",
+  "description": "Telefony, etui, przewody oraz ładowarki z informacją o zgodności.",
+  "ink": "#20384e",
+  "tint": "#d2eaff",
+  "categories": [
+    "Smartfony",
+    "Etui",
+    "Przewody",
+    "Ładowarki"
+  ],
+  "products": [
+    {
+      "key": "handset",
+      "name": "Smartfon Nova 6",
+      "price": "1199",
+      "description": "Srebrny telefon z ekranem OLED i złączem USB-C.",
+      "category": 0,
+      "attributes": {
+        "Model": "Nova 6",
+        "Pamięć": "256 GB"
+      },
+      "weight_kg": "0.18"
+    },
+    {
+      "key": "case",
+      "name": "Etui Nova 6",
+      "price": "49",
+      "description": "Zielone etui z otworami dopasowanymi do modelu Nova 6.",
+      "category": 1,
+      "attributes": {
+        "Zgodność": "Nova 6",
+        "Materiał": "TPU"
+      },
+      "weight_kg": "0.04"
+    },
+    {
+      "key": "cable",
+      "name": "Przewód Plecionka C",
+      "price": "39",
+      "description": "Jasny przewód USB-C zakończony z obu stron tą samą wtyczką.",
+      "category": 2,
+      "attributes": {
+        "Długość": "1 m",
+        "Złącza": "USB-C do USB-C"
+      },
+      "weight_kg": "0.05"
+    },
+    {
+      "key": "charger",
+      "name": "Ładowarka Mini 30",
+      "price": "79",
+      "description": "Kompaktowa ładowarka sieciowa z europejską wtyczką.",
+      "category": 3,
+      "attributes": {
+        "Moc": "30 W",
+        "Port": "USB-C PD"
+      },
+      "weight_kg": "0.09"
+    }
+  ]
+}
