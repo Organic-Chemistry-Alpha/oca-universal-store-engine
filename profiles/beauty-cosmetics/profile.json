@@ -1,0 +1,67 @@
+{
+  "schema": 1,
+  "id": "beauty-cosmetics",
+  "label": "Beauty & Cosmetics Store",
+  "name": "Kosmetyki i perfumy",
+  "headline": "Kolor, zapach, rytuał.",
+  "description": "Perfumy, pielęgnacja i makijaż dobrane do codziennych rytuałów.",
+  "ink": "#4c2235",
+  "tint": "#fad6df",
+  "categories": [
+    "Perfumy",
+    "Kremy",
+    "Makijaż",
+    "Olejki",
+    "Pielęgnacja"
+  ],
+  "products": [
+    {
+      "key": "perfume",
+      "name": "Woda perfumowana Iris",
+      "price": "149",
+      "description": "Kompozycja z nutami irysa, gruszki i cedru.",
+      "category": 0,
+      "attributes": {
+        "Pojemność": "50 ml",
+        "Rodzina zapachowa": "Kwiatowo-drzewna"
+      },
+      "weight_kg": "0.25"
+    },
+    {
+      "key": "cream",
+      "name": "Krem Velours",
+      "price": "69",
+      "description": "Lekka konsystencja zamknięta w słoiczku z zakrętką.",
+      "category": 1,
+      "attributes": {
+        "Pojemność": "50 ml",
+        "Konsystencja": "Kremowa"
+      },
+      "weight_kg": "0.12"
+    },
+    {
+      "key": "lip",
+      "name": "Pomadka Grenat",
+      "price": "55",
+      "description": "Satynowe wykończenie w odcieniu głębokiego burgundu.",
+      "category": 2,
+      "attributes": {
+        "Masa netto": "4 g",
+        "Wykończenie": "Satynowe"
+      },
+      "weight_kg": "0.035"
+    },
+    {
+      "key": "oil",
+      "name": "Olejek Ambre",
+      "price": "79",
+      "description": "Olejek w szklanej butelce z pipetą.",
+      "category": 3,
+      "attributes": {
+        "Pojemność": "30 ml",
+        "Opakowanie": "Szkło"
+      },
+      "weight_kg": "0.09"
+    }
+  ]
+}
