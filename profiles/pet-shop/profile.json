@@ -1,0 +1,66 @@
+{
+  "schema": 1,
+  "id": "pet-shop",
+  "label": "Pet Shop",
+  "name": "Sklep zoologiczny",
+  "headline": "Dla małych towarzyszy.",
+  "description": "Akcesoria, zabawki i wyposażenie na każdy psi dzień.",
+  "ink": "#254335",
+  "tint": "#d3efdc",
+  "categories": [
+    "Miski i wyposażenie",
+    "Zabawki",
+    "Karmy",
+    "Akcesoria spacerowe"
+  ],
+  "products": [
+    {
+      "key": "bowl",
+      "name": "Miska Mela",
+      "price": "49",
+      "description": "Niska miska z wyjmowanym stalowym wkładem.",
+      "category": 0,
+      "attributes": {
+        "Pojemność": "600 ml",
+        "Materiał wkładu": "Stal nierdzewna"
+      },
+      "weight_kg": "0.35"
+    },
+    {
+      "key": "rope",
+      "name": "Szarpak Splot",
+      "price": "29",
+      "description": "Pleciony bawełniany sznur z dwoma węzłami.",
+      "category": 1,
+      "attributes": {
+        "Długość": "25 cm",
+        "Materiał": "Bawełna"
+      },
+      "weight_kg": "0.15"
+    },
+    {
+      "key": "food",
+      "name": "Karma sucha Daily",
+      "price": "59",
+      "description": "Przykładowe opakowanie suchej karmy dla dorosłych psów.",
+      "category": 2,
+      "attributes": {
+        "Masa netto": "2 kg",
+        "Etap życia": "Dorosły pies"
+      },
+      "weight_kg": "2.05"
+    },
+    {
+      "key": "collar",
+      "name": "Obroża Terra",
+      "price": "45",
+      "description": "Regulowana taśma z klamrą i zaczepem do smyczy.",
+      "category": 3,
+      "attributes": {
+        "Obwód": "30–45 cm",
+        "Szerokość": "20 mm"
+      },
+      "weight_kg": "0.08"
+    }
+  ]
+}
