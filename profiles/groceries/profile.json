@@ -1,0 +1,66 @@
+{
+  "schema": 2,
+  "id": "groceries",
+  "label": "Grocery Store",
+  "name": "Żywność",
+  "headline": "Ze spiżarni na stół.",
+  "description": "Produkty sypkie, miody, makarony i świeże owoce.",
+  "ink": "#493820",
+  "tint": "#ffedc5",
+  "categories": [
+    "Produkty zbożowe",
+    "Miody",
+    "Makarony",
+    "Owoce"
+  ],
+  "products": [
+    {
+      "key": "oats",
+      "name": "Płatki owsiane górskie",
+      "price": "8.90",
+      "description": "Płatki owsiane w papierowej torebce.",
+      "category": 0,
+      "attributes": {
+        "Masa netto": "500 g",
+        "Skład": "Owies"
+      },
+      "weight_kg": "0.52"
+    },
+    {
+      "key": "honey",
+      "name": "Miód wielokwiatowy",
+      "price": "24.90",
+      "description": "Miód w zakręcanym szklanym słoiku.",
+      "category": 1,
+      "attributes": {
+        "Masa netto": "400 g",
+        "Opakowanie": "Słoik szklany"
+      },
+      "weight_kg": "0.57"
+    },
+    {
+      "key": "pasta",
+      "name": "Makaron świderki",
+      "price": "9.90",
+      "description": "Suchy makaron z semoliny z pszenicy durum.",
+      "category": 2,
+      "attributes": {
+        "Masa netto": "500 g",
+        "Kształt": "Fusilli"
+      },
+      "weight_kg": "0.52"
+    },
+    {
+      "key": "apples",
+      "name": "Jabłka czerwone",
+      "price": "7.90",
+      "description": "Przykładowa porcja jabłek w torebce papierowej.",
+      "category": 3,
+      "attributes": {
+        "Masa netto": "1 kg",
+        "Rodzaj": "Świeże owoce"
+      },
+      "weight_kg": "1.02"
+    }
+  ]
+}
