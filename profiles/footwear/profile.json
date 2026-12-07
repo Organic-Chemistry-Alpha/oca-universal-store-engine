@@ -1,0 +1,90 @@
+{
+  "schema": 2,
+  "id": "footwear",
+  "label": "Footwear Store",
+  "name": "Obuwie",
+  "headline": "Wybierz swoją parę.",
+  "description": "Od lekkich sneakersów po sznurowane buty na szlak.",
+  "ink": "#483718",
+  "tint": "#fff0b8",
+  "categories": [
+    "Sneakersy",
+    "Mokasyny",
+    "Buty trekkingowe",
+    "Sandały"
+  ],
+  "products": [
+    {
+      "key": "sneakers",
+      "name": "Sneakersy Corsa",
+      "price": "239",
+      "description": "Jasna para z niską cholewką i sznurowaniem.",
+      "category": 0,
+      "attributes": {
+        "Cholewka": "Tkanina i zamsz",
+        "Rozmiar EU": [
+          "38",
+          "39",
+          "40",
+          "41"
+        ]
+      },
+      "weight_kg": "0.72",
+      "variation_attribute": "Rozmiar EU"
+    },
+    {
+      "key": "loafers",
+      "name": "Mokasyny Nola",
+      "price": "299",
+      "description": "Koniakowe mokasyny ze skórzaną cholewką.",
+      "category": 1,
+      "attributes": {
+        "Zapięcie": "Wsuwane",
+        "Rozmiar EU": [
+          "39",
+          "40",
+          "41",
+          "42"
+        ]
+      },
+      "weight_kg": "0.68",
+      "variation_attribute": "Rozmiar EU"
+    },
+    {
+      "key": "boots",
+      "name": "Buty trekkingowe Skała",
+      "price": "349",
+      "description": "Piaskowe buty za kostkę z bieżnikowaną podeszwą.",
+      "category": 2,
+      "attributes": {
+        "Cholewka": "Za kostkę",
+        "Rozmiar EU": [
+          "40",
+          "41",
+          "42",
+          "43"
+        ]
+      },
+      "weight_kg": "1.14",
+      "variation_attribute": "Rozmiar EU"
+    },
+    {
+      "key": "sandals",
+      "name": "Sandały Lido",
+      "price": "159",
+      "description": "Płaskie czarne sandały z regulowanymi paskami.",
+      "category": 3,
+      "attributes": {
+        "Zapięcie": "Sprzączka",
+        "Rozmiar EU": [
+          "36",
+          "37",
+          "38",
+          "39"
+        ]
+      },
+      "weight_kg": "0.44",
+      "variation_attribute": "Rozmiar EU"
+    }
+  ]
+}
