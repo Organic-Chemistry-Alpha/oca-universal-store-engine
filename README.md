@@ -23,6 +23,10 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
   <a href="https://github.com/user-attachments/assets/93b951bf-2a3a-4285-83f1-c748f69da0e4"><img src="./oca-universal-store-engine-en.webp" width="1152" alt="Universal Store Engine — six WooCommerce storefronts. Play the English MP4."></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/7bf79034-387e-486b-a8ec-1d1ca386b05a"><img src="./oca-universal-store-engine-pl.webp" width="1152" alt="Uniwersalny silnik sklepu — sześć witryn WooCommerce. Otwórz polski film MP4."></a>
+</p>
+
 # OCA Universal Store Engine
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
