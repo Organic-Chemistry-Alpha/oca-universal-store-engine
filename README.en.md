@@ -4,7 +4,7 @@
 
 Build a WooCommerce storefront from one engine and 18 interchangeable industry profiles. Select a profile in WordPress to change the collection, categories, photographs and colour palette at the same catalogue URL. Each profile comes with four optional sample products.
 
-**[Download the complete 1.1.1 kit](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/OCA-Store-Kit-1.1.1.zip)** · [Installation and upgrades](INSTALL-EN.md) · [SHA-256 checksums](dist/v1.1.1/SHA256SUMS.txt)
+**[Download the complete 1.1.1 kit](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/OCA-Store-Kit-1.1.1.zip)** · [Installation and upgrades](INSTALL-EN.md) · [SHA-256 checksums](dist/v1.1.1/SHA256SUMS.txt) · [Kit valuation](#kit-valuation)
 
 ![Fashion storefront on a desktop screen](preview-fashion.webp)
 
@@ -42,6 +42,23 @@ Install WooCommerce, the [engine plugin](https://github.com/Organic-Chemistry-Al
 - Physical samples use the store’s weight unit. The four virtual products include downloadable files and skip shipping. The pharmaceutical profile illustrates dosage forms and packaging with four unpriced catalogue entries that cannot be purchased.
 - Twelve sample products across apparel, footwear, sportswear and jewellery have four size variations each. Each variation has its own SKU, price and availability.
 - Switching profiles moves previously published samples to drafts. Switching back restores the samples the engine had paused, with their original IDs. Manual edits are retained. Assign your own products to a profile category to include them in the storefront.
+
+## Kit valuation
+
+**Release 1.1.1 · Polish market · 8 December 2026** · [Wycena po polsku](README.md#wycena-pakietu)
+
+The complete kit is **free to download** from GitHub. It contains 20 installable ZIPs (the engine, one shared theme and 18 industry profiles), plus installation guides in four languages. The profiles include 72 sample products, 48 variations and 90 WebP image files. [Release 1.1.1 contents](dist/v1.1.1/)
+
+| Scope | Price or estimate, excluding VAT |
+| --- | ---: |
+| Download the complete kit for self-installation | **PLN 0** |
+| Kit plus 1–2 hours of personal support for the first installation | PLN 300–500 |
+| Launch one client-branded store with one profile, up to 5 products using client-supplied materials, payment and shipping setup, and a test order | PLN 2,500–4,500 |
+| Rebuild the entire kit on WordPress and WooCommerce | **PLN 10,000–18,000** |
+
+The support and store launch figures are suggested service prices. The rebuild estimate allows 40–70 hours for the engine, product import, variations, theme and testing at PLN 200/hour (PLN 8,000–14,000), plus 25–50 hours for the industry configurations, materials and guides at PLN 80/hour (PLN 2,000–4,000). The shared engine is counted once across all 18 profiles. The midpoint is **PLN 14,000 excluding VAT**. The hours are estimates. The hourly rates come from a published Polish rate card. [Studio Kalmus hourly rates](https://studiokalmus.com/uslugi/programista-na-godziny)
+
+For comparison, the regular licences for the Flatsome and WoodMart themes were listed at USD 59 and USD 69 respectively, including updates and six months of support. ITKreatywni quoted WooCommerce store launches from PLN 4,200 excluding VAT, including five sample products, payment and notification setup, and training. These are advertised prices. A sale price for the complete OCA kit has yet to be verified. [Flatsome](https://themeforest.net/item/flatsome-multipurpose-responsive-woocommerce-theme/5484319) · [WoodMart](https://themeforest.net/item/woodmart-woocommerce-wordpress-theme/20264492) · [ITKreatywni pricing](https://itkreatywni.pl/cennik/)
 
 ## Source and build
 

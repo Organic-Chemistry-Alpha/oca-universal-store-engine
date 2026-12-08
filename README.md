@@ -33,7 +33,7 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
 
 Jeden silnik WooCommerce i 18 wymiennych konfiguracji branżowych. W panelu wybierasz branżę, a ta sama strona sklepu wczytuje jej kolekcję, kategorie, zdjęcia oraz paletę kolorów. Każdy profil zawiera cztery opcjonalne karty przykładowych produktów z atrybutami zapisanymi w WooCommerce.
 
-**[Pobierz kompletny zestaw 1.1.1](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/OCA-Store-Kit-1.1.1.zip)** · [Instalacja krok po kroku](INSTALL-PL.md) · [Sumy kontrolne](dist/v1.1.1/SHA256SUMS.txt)
+**[Pobierz kompletny zestaw 1.1.1](https://github.com/Organic-Chemistry-Alpha/oca-universal-store-engine/releases/download/v1.1.1/OCA-Store-Kit-1.1.1.zip)** · [Instalacja krok po kroku](INSTALL-PL.md) · [Sumy kontrolne](dist/v1.1.1/SHA256SUMS.txt) · [Wycena pakietu](#wycena-pakietu)
 
 ![Widok przykładowego sklepu z modą na komputerze](preview-fashion.webp)
 
@@ -80,6 +80,23 @@ W dotychczasowym zestawie są również **Beauty & Cosmetics** (kosmetyki i perf
 - Cztery karty profilu farmaceutycznego pokazują postacie i opakowania. Import tworzy je bez ceny. WooCommerce wyświetla je w katalogu i pomija możliwość zakupu. To demonstracja wyglądu katalogu.
 - Po zmianie profilu poprzednie przykłady trafiają do szkiców. Gdy wracasz, silnik przywraca wcześniej opublikowane przykłady z tymi samymi identyfikatorami. Ceny, zmienione nazwy i zdjęcia pozostają edytowalne. Własne produkty włączysz do kolekcji przez przypisanie kategorii.
 - Dokumentacja jest dostępna w czterech językach. Panel OCA i przykładowy katalog są po polsku. WordPress i WooCommerce używają ustawień języka danej witryny.
+
+## Wycena pakietu
+
+**Wydanie 1.1.1 · rynek polski · 8 grudnia 2026 r.** · [Read this valuation in English](README.en.md#kit-valuation)
+
+Pełny zestaw można pobrać z GitHuba za **0 zł**. Zawiera 20 instalatorów ZIP (silnik, wspólny motyw i 18 profili branżowych) oraz instrukcje instalacji w czterech językach. Profile obejmują 72 produkty demonstracyjne, 48 wariantów i 90 plików graficznych WebP. [Zawartość wydania 1.1.1](dist/v1.1.1/)
+
+| Zakres | Kwota netto |
+| --- | ---: |
+| Pobranie kompletu do samodzielnej instalacji | **0 zł** |
+| Komplet i 1–2 godziny indywidualnej pomocy przy pierwszej instalacji | 300–500 zł |
+| Uruchomienie jednego sklepu pod marką klienta, z jednym profilem, maks. 5 produktami z materiałów klienta, konfiguracją płatności i dostawy oraz zamówieniem testowym | 2 500–4 500 zł |
+| Odtworzenie całego zestawu na bazie WordPressa i WooCommerce | **10 000–18 000 zł** |
+
+Kwoty za pomoc i wdrożenie to proponowane ceny usług. Szacunek odtworzenia obejmuje 40–70 godzin pracy nad silnikiem, importem, wariantami, motywem i testami po 200 zł/h (8 000–14 000 zł) oraz 25–50 godzin na konfiguracje branżowe, materiały i instrukcje po 80 zł/h (2 000–4 000 zł). Wspólny silnik policzono raz dla wszystkich 18 profili. Środek przedziału wynosi **14 000 zł netto**. Liczba godzin jest założeniem wyceny. Stawki pochodzą z publicznego cennika. [Stawki godzinowe Studio Kalmus](https://studiokalmus.com/uslugi/programista-na-godziny)
+
+Dla porównania, licencje standardowe motywów Flatsome i WoodMart kosztowały odpowiednio 59 USD i 69 USD, z aktualizacjami i sześcioma miesiącami wsparcia. Za wdrożenie sklepu WooCommerce z pięcioma przykładowymi produktami, konfiguracją płatności i powiadomień oraz szkoleniem ITKreatywni podawali cenę od 4 200 zł netto. Są to ceny ofertowe. Cena sprzedaży całego zestawu OCA pozostaje niepotwierdzona. [Flatsome](https://themeforest.net/item/flatsome-multipurpose-responsive-woocommerce-theme/5484319) · [WoodMart](https://themeforest.net/item/woodmart-woocommerce-wordpress-theme/20264492) · [Cennik ITKreatywni](https://itkreatywni.pl/cennik/)
 
 ## Kod źródłowy
 
