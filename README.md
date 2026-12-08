@@ -19,7 +19,9 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
   <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowana złota moneta OCAMOL z atomem"></a>
 </p>
 
-[![Universal Store Engine — six WooCommerce storefronts. Play the English MP4.](./oca-universal-store-engine-en.webp)](https://github.com/user-attachments/assets/93b951bf-2a3a-4285-83f1-c748f69da0e4)
+<p align="center">
+  <a href="https://github.com/user-attachments/assets/93b951bf-2a3a-4285-83f1-c748f69da0e4"><img src="./oca-universal-store-engine-en.webp" width="1152" alt="Universal Store Engine — six WooCommerce storefronts. Play the English MP4."></a>
+</p>
 
 # OCA Universal Store Engine
 
