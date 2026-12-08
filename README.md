@@ -19,6 +19,8 @@ https://github.com/user-attachments/assets/45520884-6dec-4de6-835a-070d9e9fe9cc
   <a href="./alphacoin-avatar.webp"><img src="./alphacoin-avatar.webp" width="384" alt="Animowana złota moneta OCAMOL z atomem"></a>
 </p>
 
+https://github.com/user-attachments/assets/93b951bf-2a3a-4285-83f1-c748f69da0e4
+
 # OCA Universal Store Engine
 
 [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
