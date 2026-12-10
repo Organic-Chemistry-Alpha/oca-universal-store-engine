@@ -122,11 +122,12 @@ Podstawą są publiczny motyw oraz moduły OCA Community Store, wyprowadzone z o
 [Projekt bazowy](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store) · [Autorstwo zasobów](NOTICES.md) · [Licencja GPL-2.0-or-later](LICENSE)
 
 
-## Katalogi OCA w PDF
 
-Otwórz lub pobierz katalog w wybranej wersji językowej:
+## 🌍 Interaktywne katalogi OCA w PDF
 
-- 🇵🇱 [Katalog OCA — polski](docs/catalogues/OCA-Katalog-PL.pdf)
-- 🇬🇧 [OCA Catalogue — English](docs/catalogues/OCA-Katalog-EN.pdf)
-- 🇩🇪 [OCA-Katalog — Deutsch](docs/catalogues/OCA-Katalog-DE.pdf)
-- 🇺🇦 [Каталог OCA — українська](docs/catalogues/OCA-Katalog-UK.pdf)
+Katalogi z aktywnymi hiperłączami do producentów i ofert produktowych.
+
+- 🇵🇱 [Katalog polski](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-PL.pdf)
+- 🇬🇧 [English catalogue](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-EN.pdf)
+- 🇩🇪 [Deutscher Katalog](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-DE.pdf)
+- 🇺🇦 [Український каталог](https://organic-chemistry-alpha.github.io/import-z-chin-poradnik/docs/catalogues/OCA-Katalog-UK.pdf)
