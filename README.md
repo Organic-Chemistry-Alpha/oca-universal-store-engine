@@ -120,3 +120,13 @@ Test integracyjny wymaga jednorazowej instalacji WordPressa z aktywnym WooCommer
 Podstawą są publiczny motyw oraz moduły OCA Community Store, wyprowadzone z organicchemistryalpha.com. To wydanie zawiera branżowe katalogi demonstracyjne. Płatności, podatki i przewoźników konfiguruje właściciel swojej instalacji.
 
 [Projekt bazowy](https://github.com/Organic-Chemistry-Alpha/organic-chemistry-alpha-community-store) · [Autorstwo zasobów](NOTICES.md) · [Licencja GPL-2.0-or-later](LICENSE)
+
+
+## Katalogi OCA w PDF
+
+Otwórz lub pobierz katalog w wybranej wersji językowej:
+
+- 🇵🇱 [Katalog OCA — polski](docs/catalogues/OCA-Katalog-PL.pdf)
+- 🇬🇧 [OCA Catalogue — English](docs/catalogues/OCA-Katalog-EN.pdf)
+- 🇩🇪 [OCA-Katalog — Deutsch](docs/catalogues/OCA-Katalog-DE.pdf)
+- 🇺🇦 [Каталог OCA — українська](docs/catalogues/OCA-Katalog-UK.pdf)
